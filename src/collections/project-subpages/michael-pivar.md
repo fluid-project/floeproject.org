@@ -11,4 +11,4 @@ thumbnailImage: ''
 thumbnailAltText: ''
 ---
 
-Michael has worked in film and TV production for 15+ years. Building on his experiences of working with others to tell their stories, Mike completed a master’s degree in Inclusive Design at OCAD University to learn how to develop communication tools that support self-expression.
+Michael Pivar is a researcher and filmmaker who uses inclusive design principles across all his work to enhance communication. A 2026 graduate from OCAD University’s Inclusive Design master’s program, he has a Graduate Diploma in Communications Studies and Honours B.A. in English Literature and Music. Mike has worked multiple roles in film and TV for over 15 years while producing and directing short films that highlight underrepresented perspectives. Documenting stories of people using assistive devices led Mike to study Inclusive Design at OCAD and volunteer with the Baby Bliss Bot project. Mike is interested in UI/UX design as a way to make AAC tools more adaptable to each individual’s diverse needs.
