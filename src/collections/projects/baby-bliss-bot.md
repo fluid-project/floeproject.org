@@ -132,7 +132,7 @@ Cindy Li: cli@ocadu.ca
 - Cindy Li 
 - Daniel Cho
 - David Rokeby
-- Hannes Ljusås
+- [Hannes Ljusås](./Hannes-Ljusås)
 - Joseph Scheuhammer 
 - Justin Obara
 
