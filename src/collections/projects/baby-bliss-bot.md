@@ -128,7 +128,7 @@ Cindy Li: cli@ocadu.ca
 ### Technical Development
 
 - Antonio Gamba-Bari
-- [Antranig Basman](./https://ponder.org.uk/)
+- [Antranig Basman](https://ponder.org.uk/)
 - [Cindy Qi Li](./Cindy-Qi-Li)
 - [Daniel Cho](./Daniel-Cho)
 - [David Rokeby](http://www.davidrokeby.com/)
