@@ -127,7 +127,7 @@ Cindy Li: cli@ocadu.ca
 
 ### Technical Development
 
-- [Antonio Gamba-Bari](mailto:lodeanto@gmail.com "mailto:lodeanto@gmail.com")
+- Antonio Gamba-Bari
 - Antranig Basman
 - Cindy Li 
 - Daniel Cho
@@ -141,11 +141,16 @@ Cindy Li: cli@ocadu.ca
 - Andrea Lee
 - Angelika Seeschaaf-Veres
 - Boguslaw Ubik-Perski
+- Hanna Usatenko
 - Margareta Jennische
 - Michael Pivar
 - Shirley McNaughton
 - Susie Blackstien-Adler
 - Thaksha Krish
+
+### Font Development
+
+- Kaveh Ashourinia
 
 <br>
 
