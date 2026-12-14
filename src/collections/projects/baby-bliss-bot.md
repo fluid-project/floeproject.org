@@ -129,28 +129,30 @@ Cindy Li: cli@ocadu.ca
 
 - Antonio Gamba-Bari
 - Antranig Basman
-- Cindy Li 
-- Daniel Cho
+- [Cindy Qi Li](./Cindy-Qi-Li)
+- [Daniel Cho](./Daniel-Cho)
 - David Rokeby
 - [Hannes Ljusås](./Hannes-Ljusås)
-- Joseph Scheuhammer 
-- Justin Obara
+- [Joseph Scheuhammer](./Joseph-Scheuhammer)
+- [Justin Obara](./Justin-Obara)
 
 ### UI/UX Development
 
-- Andrea Lee
-- Angelika Seeschaaf-Veres
-- Boguslaw Ubik-Perski
-- Hanna Usatenko
-- Margareta Jennische
-- Michael Pivar
-- Shirley McNaughton
-- Susie Blackstien-Adler
-- Thaksha Krish
+- [Andrea Lee](./Andrea-Lee)
+- [Angelika Seeschaaf-Veres](./Angelika-Seeschaaf-Veres)
+- [Angelique Saunders](./Angelique-Saunders)
+- [Boguslaw Ubik-Perski](./Bogusław-Ubik-Perski)
+- [Hanna Usatenko](./Hanna-Usatenko)
+- Linh (Huỳnh Lê Khánh Linh)
+- [Margareta Jennische](./Margareta-Jennische)
+- [Michael Pivar](./Michael-Pivar)
+- [Shirley McNaughton](./Shirley-McNaughton)
+- [Susie Blackstien-Adler](./Susie-Blackstien-Adler)
+- [Thaksha Krishnagumar](./Thaksha-Krishnagumar)
 
 ### Font Development
 
-- Kaveh Ashourinia
+- [Kaveh Ashourinia](./Kaveh-Ashourinia)
 
 <br>
 
