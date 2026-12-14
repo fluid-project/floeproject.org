@@ -128,10 +128,10 @@ Cindy Li: cli@ocadu.ca
 ### Technical Development
 
 - Antonio Gamba-Bari
-- Antranig Basman
+- [Antranig Basman](./https://ponder.org.uk/)
 - [Cindy Qi Li](./Cindy-Qi-Li)
 - [Daniel Cho](./Daniel-Cho)
-- David Rokeby
+- [David Rokeby](http://www.davidrokeby.com/)
 - [Hannes Ljusås](./Hannes-Ljusås)
 - [Joseph Scheuhammer](./Joseph-Scheuhammer)
 - [Justin Obara](./Justin-Obara)
@@ -143,7 +143,7 @@ Cindy Li: cli@ocadu.ca
 - [Angelique Saunders](./Angelique-Saunders)
 - [Boguslaw Ubik-Perski](./Bogusław-Ubik-Perski)
 - [Hanna Usatenko](./Hanna-Usatenko)
-- Linh (Huỳnh Lê Khánh Linh)
+- [Linh (Huỳnh Lê Khánh Linh)](./Linh)
 - [Margareta Jennische](./Margareta-Jennische)
 - [Michael Pivar](./Michael-Pivar)
 - [Shirley McNaughton](./Shirley-McNaughton)
