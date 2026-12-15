@@ -11,4 +11,4 @@ thumbnailImage: ''
 thumbnailAltText: ''
 ---
 
-Daniel is a Senior Inclusive Developer at the Inclusive Design Research Centre at OCAD University, who has extensive knowledge in accessibility. From his prior experience working in a project involving development of an assistive technologies supported web application, his expertise would help further development of the adaptive palette.
+Daniel is an Inclusive Developer at the Inclusive Design Research Centre at OCAD University, who has extensive knowledge in accessibility. From his prior experience working in a project involving development of an assistive technologies supported web application, his expertise would help further development of the adaptive palette.
